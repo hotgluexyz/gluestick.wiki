@@ -7,6 +7,10 @@ This document serves as an initial barebones documentation - it will be improved
 ## Methods
 * [read_csv_folder](#read_csv_folder)
 * [json_tuple_to_cols](#json_tuple_to_cols)
+* [rename](#rename)
+* [explode_json_to_rows](#explode_json_to_rows)
+* [explode_json_to_cols](#explode_json_to_cols)
+* [array_to_dict_reducer](#array_to_dict_reducer)
 
 ***
 
@@ -115,3 +119,41 @@ Index
 ```
 
 ***
+
+### explode_json_to_cols
+
+Converts a JSON column that has an array value such as `[{"Name": "First", "Value": "John"}, {"Name": "Last", "Value": "Smith"}]` into a dataframe with a column for each value. Note that the new series produced from the JSON will be de-duplicated and inner joined with the index.
+
+```py
+def explode_json_to_cols(df, column_name, **kwargs):
+               :param df : the dataframe
+               :param column_name: the column that has the JSON in it.
+               :param reducer: a reducer that will convert the array of JSON into a panda series
+                   .. versionadded:: 1.0.0
+               :return df - a new data frame with the JSON line expanded into columns and rows
+```
+
+**Examples**
+
+```py
+               IN[5]: explode_json_to_rows(df, df['ProductRef'] )
+               an example of the ProductRef would be:
+               {"value": "Hi Tea Chipper","name": "Product"},
+               Out[5]:
+                Product
+    Index
+    1037            Hi Tea Chipper
+               """
+```
+***
+
+### array_to_dict_reducer
+
+Convert an array into a dictionary
+
+```py
+def array_to_dict_reducer(key_prop, value_prop):
+    :param key_prop: property in dictionary for key
+    :param value_prop: property in dictionary for value
+    :return: a dictionary that has all the accumulated values
+```
