@@ -4,6 +4,9 @@ gluestick is still under heavy maintenance. Functions are subject to change beha
 
 This document serves as an initial barebones documentation - it will be improved in the near future.
 
+## Recipes
+* [Basic Data Cleansing + Transformations](https://github.com/hotgluexyz/recipes/blob/master/src/basic.ipynb)
+
 ## Methods
 * [read_csv_folder](#read_csv_folder)
 * [json_tuple_to_cols](#json_tuple_to_cols)
