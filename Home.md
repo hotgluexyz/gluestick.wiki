@@ -1,8 +1,8 @@
 # gluestick docs
 
-gluestick is still under heavy maintenance. Functions are subject to change behavior, and documentation will be updated accordingly.
+gluestick is still under development. Functions are subject to change behavior, and documentation will be updated accordingly.
 
-This document serves as an initial barebones documentation - it will be improved in the near future. It contains:
+This document serves as an initial set of  documentation - it will be improved in the near future. It contains:
 * a list of recipes - walkthroughs using gluestick for various purposes, developed by the [hotglue](https://hotglue.xyz) team.
 * a list of functions currently supported in gluestick, along with a description and example usage
 
@@ -14,6 +14,9 @@ This document serves as an initial barebones documentation - it will be improved
 
 ## Recipes
 * [Basic Data Cleansing + Transformations](https://github.com/hotgluexyz/recipes/blob/master/src/basic.ipynb)
+* [Building an MRR Report from Quickbooks Data](https://github.com/hotgluexyz/recipes/blob/master/src/mrr.ipynb)
+* [Standardizing Salesforce Data](https://github.com/hotgluexyz/recipes/blob/master/src/salesforce.ipynb)
+* [Standardizing Quickbooks Data](https://github.com/hotgluexyz/recipes/blob/master/src/quickbooks.ipynb)
 
 ## Functions
 * [read_csv_folder](#read_csv_folder)
