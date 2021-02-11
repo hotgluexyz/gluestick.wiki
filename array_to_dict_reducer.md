@@ -1,4 +1,4 @@
-# Description
+# array_to_dict_reducer
 
 Combines array of JSON dictionaries to a single dictionary with an aggregated value.
 
