@@ -7,10 +7,12 @@ Convert a column with a JSON tuple in it to two column (typically a name, value 
 ```py
 json_tuple_to_cols(df, column_name, col_config={'cols': {'key_prop': 'Name', 'value_prop': 'Value'},
                                                     'look_up': {'key_prop': 'name', 'value_prop': 'value'}}):
+"""
     :param df: the data frame
     :param column_name: column with the json tuple
     :param col_config: conversion config
     :return: a modified dataframe
+"""
 ```
 
 # Example
