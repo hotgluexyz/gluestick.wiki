@@ -1,10 +1,10 @@
-# gluestick docs
+# gluegun docs
 
-gluestick is still under development. Functions are subject to change behavior, and documentation will be updated accordingly.
+gluegun is still under development. Functions are subject to change behavior, and documentation will be updated accordingly.
 
 This document serves as an initial set of  documentation - it will be improved in the near future. It contains:
-* a list of recipes - walkthroughs using gluestick for various purposes, developed by the [hotglue](https://hotglue.xyz) team.
-* a list of functions currently supported in gluestick, along with a description and example usage
+* a list of recipes - walkthroughs using gluegun for various purposes, developed by the [hotglue](https://hotglue.xyz) team.
+* a list of functions currently supported in gluegun, along with a description and example usage
 
 ## Links
 * [Source]
@@ -26,6 +26,6 @@ This document serves as an initial set of  documentation - it will be improved i
 * [explode_json_to_cols](explode_json_to_cols)
 * [array_to_dict_reducer](array_to_dict_reducer)
 
-[Source]: https://github.com/hotgluexyz/gluestick
-[Wiki]: https://github.com/hotgluexyz/gluestick/wiki
-[Issues]: https://github.com/hotgluexyz/gluestick/issues
+[Source]: https://github.com/hotgluexyz/gluegun
+[Wiki]: https://github.com/hotgluexyz/gluegun/wiki
+[Issues]: https://github.com/hotgluexyz/gluegun/issues
