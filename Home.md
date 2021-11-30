@@ -26,6 +26,6 @@ This document serves as an initial set of  documentation - it will be improved i
 * [explode_json_to_cols](explode_json_to_cols)
 * [array_to_dict_reducer](array_to_dict_reducer)
 
-[Source]: https://github.com/hotgluexyz/gluegun
-[Wiki]: https://github.com/hotgluexyz/gluegun/wiki
-[Issues]: https://github.com/hotgluexyz/gluegun/issues
+[Source]: https://github.com/hotgluexyz/gluestick
+[Wiki]: https://github.com/hotgluexyz/gluestick/wiki
+[Issues]: https://github.com/hotgluexyz/gluestick/issues
