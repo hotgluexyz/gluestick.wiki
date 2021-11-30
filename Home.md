@@ -1,6 +1,6 @@
-# gluegun docs
+# gluestick docs
 
-gluegun is still under development. Functions are subject to change behavior, and documentation will be updated accordingly.
+gluestick is still under development. Functions are subject to change behavior, and documentation will be updated accordingly.
 
 This document serves as an initial set of  documentation - it will be improved in the near future. It contains:
 * a list of recipes - walkthroughs using gluegun for various purposes, developed by the [hotglue](https://hotglue.xyz) team.
